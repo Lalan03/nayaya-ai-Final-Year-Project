@@ -1,0 +1,715 @@
+/* =========================================================
+   NYAYA AI • GLOBAL STYLESHEET
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* =========================================================
+   TAILWIND
+========================================================= */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root {
+
+  --bg-primary: #020817;
+
+  --bg-secondary: #0F172A;
+
+  --bg-card: rgba(255, 255, 255, 0.05);
+
+  --border-primary: rgba(255, 255, 255, 0.08);
+
+  --text-primary: #FFFFFF;
+
+  --text-secondary: #CBD5E1;
+
+  --text-muted: #94A3B8;
+
+  --gold: #FBBF24;
+
+  --orange: #FB923C;
+
+  --green: #22C55E;
+
+  --danger: #EF4444;
+
+  --shadow-primary:
+    0 20px 60px rgba(0, 0, 0, 0.45);
+
+}
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  min-width: 0;
+
+}
+
+html,
+body,
+#root {
+
+  width: 100%;
+
+  min-height: 100%;
+
+  overflow-x: hidden;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  font-family: 'Inter', sans-serif;
+
+  background:
+    linear-gradient(
+      to bottom right,
+      #020817,
+      #061126,
+      #020817
+    );
+
+  color: var(--text-primary);
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+
+  text-rendering: optimizeLegibility;
+
+  line-height: 1.5;
+
+}
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+
+  background: var(--gold);
+
+  color: #000000;
+
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+
+  width: 8px;
+
+  height: 8px;
+
+}
+
+::-webkit-scrollbar-track {
+
+  background: #08101F;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    linear-gradient(
+      to bottom,
+      var(--gold),
+      var(--orange)
+    );
+
+  border-radius: 999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+  background:
+    linear-gradient(
+      to bottom,
+      #FFD54A,
+      #FDBA74
+    );
+
+}
+
+/* Firefox */
+
+* {
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    var(--gold)
+    #08101F;
+
+}
+
+/* =========================================================
+   TYPOGRAPHY
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+  line-height: 1.15;
+
+  font-weight: 700;
+
+}
+
+p {
+
+  color: var(--text-secondary);
+
+}
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+
+  text-decoration: none;
+
+  color: inherit;
+
+  transition:
+    color 0.25s ease,
+    opacity 0.25s ease;
+
+}
+
+a:hover {
+
+  opacity: 0.92;
+
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+button {
+
+  font-family: inherit;
+
+  border: none;
+
+  outline: none;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease,
+    background 0.25s ease,
+    border 0.25s ease,
+    box-shadow 0.25s ease;
+
+}
+
+button:active {
+
+  transform: scale(0.98);
+
+}
+
+button:disabled {
+
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+}
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+input,
+textarea,
+select {
+
+  font-family: inherit;
+
+  color: white;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+
+  outline: none;
+
+}
+
+input::placeholder,
+textarea::placeholder {
+
+  color: #64748B;
+
+}
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+img {
+
+  max-width: 100%;
+
+  display: block;
+
+}
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.container-width {
+
+  width: 100%;
+
+  max-width: 1280px;
+
+  margin-inline: auto;
+
+  padding-inline: 20px;
+
+}
+
+/* =========================================================
+   GLASS EFFECT
+========================================================= */
+
+.glass-effect {
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-primary);
+
+  backdrop-filter: blur(20px);
+
+  -webkit-backdrop-filter: blur(20px);
+
+}
+
+/* =========================================================
+   GLASS CARD
+========================================================= */
+
+.glass-card {
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.06),
+      rgba(255, 255, 255, 0.03)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(20px);
+
+  -webkit-backdrop-filter: blur(20px);
+
+  border-radius: 28px;
+
+  box-shadow:
+    var(--shadow-primary);
+
+}
+
+/* =========================================================
+   GOLD BUTTON
+========================================================= */
+
+.gold-btn {
+
+  background:
+    linear-gradient(
+      to right,
+      var(--gold),
+      var(--orange)
+    );
+
+  color: #000000;
+
+  font-weight: 700;
+
+  height: 48px;
+
+  padding-inline: 24px;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+
+}
+
+.gold-btn:hover {
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 30px rgba(251, 191, 36, 0.28);
+
+}
+
+/* =========================================================
+   OUTLINE BUTTON
+========================================================= */
+
+.outline-btn {
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  color: white;
+
+  height: 48px;
+
+  padding-inline: 24px;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  transition:
+    background 0.25s ease,
+    border 0.25s ease,
+    transform 0.25s ease;
+
+}
+
+.outline-btn:hover {
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border-color:
+    rgba(255, 255, 255, 0.15);
+
+}
+
+/* =========================================================
+   INPUT FIELD
+========================================================= */
+
+.input-field {
+
+  width: 100%;
+
+  height: 48px;
+
+  border-radius: 16px;
+
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  border:
+    1px solid rgba(255, 255, 255, 0.08);
+
+  padding-inline: 16px;
+
+  color: white;
+
+  transition:
+    border 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+
+}
+
+.input-field:focus {
+
+  border-color: var(--gold);
+
+  background:
+    rgba(255, 255, 255, 0.06);
+
+  box-shadow:
+    0 0 0 4px rgba(251, 191, 36, 0.12);
+
+}
+
+/* =========================================================
+   SIDEBAR LINK
+========================================================= */
+
+.sidebar-link {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border-radius: 18px;
+
+  color: var(--text-secondary);
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    color 0.25s ease;
+
+}
+
+.sidebar-link:hover {
+
+  background:
+    rgba(255, 255, 255, 0.06);
+
+  color: white;
+
+}
+
+.sidebar-link.active {
+
+  background:
+    linear-gradient(
+      to right,
+      var(--gold),
+      var(--orange)
+    );
+
+  color: #000000;
+
+  font-weight: 700;
+
+  box-shadow:
+    0 12px 30px rgba(251, 191, 36, 0.25);
+
+}
+
+/* =========================================================
+   GRADIENT TEXT
+========================================================= */
+
+.gradient-text {
+
+  background:
+    linear-gradient(
+      to right,
+      var(--gold),
+      var(--orange)
+    );
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+}
+
+/* =========================================================
+   HOVER LIFT
+========================================================= */
+
+.hover-lift {
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+}
+
+.hover-lift:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.35);
+
+}
+
+/* =========================================================
+   FADE ANIMATION
+========================================================= */
+
+.fade-in {
+
+  animation: fadeIn 0.5s ease;
+
+}
+
+@keyframes fadeIn {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(12px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
+
+/* =========================================================
+   FLOAT ANIMATION
+========================================================= */
+
+.float {
+
+  animation: floating 4s ease-in-out infinite;
+
+}
+
+@keyframes floating {
+
+  0% {
+
+    transform: translateY(0px);
+
+  }
+
+  50% {
+
+    transform: translateY(-8px);
+
+  }
+
+  100% {
+
+    transform: translateY(0px);
+
+  }
+
+}
+
+/* =========================================================
+   GLOW EFFECT
+========================================================= */
+
+.glow {
+
+  animation: glow 2.5s ease infinite;
+
+}
+
+@keyframes glow {
+
+  0% {
+
+    box-shadow:
+      0 0 10px rgba(251, 191, 36, 0.18);
+
+  }
+
+  50% {
+
+    box-shadow:
+      0 0 30px rgba(251, 191, 36, 0.38);
+
+  }
+
+  100% {
+
+    box-shadow:
+      0 0 10px rgba(251, 191, 36, 0.18);
+
+  }
+
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1024px) {
+
+  .container-width {
+
+    padding-inline: 18px;
+
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  html {
+
+    font-size: 95%;
+
+  }
+
+  .glass-card {
+
+    border-radius: 24px;
+
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  html {
+
+    font-size: 92%;
+
+  }
+
+  .container-width {
+
+    padding-inline: 14px;
+
+  }
+
+}
